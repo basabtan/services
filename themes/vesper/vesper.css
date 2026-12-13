@@ -1,0 +1,63 @@
+/* Facet Vesper · 1.0 · Add data-look="vesper" to a root. The tokens inherit locally. */
+[data-look="vesper"]{
+ color-scheme:dark;
+ --fv-sky:#101324;--fv-base:#181d32;--fv-ink:#fcf6ef;--fv-muted:#c2c5dd;--fv-silver:#e7e8fa;
+ --fv-rail:rgba(207,214,255,.20);--fv-rim:rgba(224,226,255,.28);
+ --fv-violet:#c2a3ff;--fv-blue:#82c5ff;--fv-gold:#ffc682;--fv-rose:#ff92af;--fv-ice:#dadffc;
+ --fv-stone:var(--fv-violet);--fv-bright:#e4ceff;--fv-deep:#6746c6;
+ --fv-display:"Josefin Sans","Century Gothic",Futura,sans-serif;
+ --fv-body:"IBM Plex Sans",system-ui,sans-serif;--fv-mono:"IBM Plex Mono",Consolas,monospace;
+ --fv-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");
+ --fv-field:var(--fv-grain),radial-gradient(ellipse at 76% -5%,#372860 0%,transparent 44%),radial-gradient(ellipse at 6% 85%,#192950,transparent 57%),linear-gradient(135deg,#12162a,#101122 84%);
+ --fv-light:linear-gradient(117deg,#fff1 0 17%,transparent 17.1% 64%,#ffffff06 64.1% 76%,transparent 76.1%);
+ --fv-glass:linear-gradient(132deg,#363e5bdf,#20243bea 51%,#22263fe8);
+ --fv-shadow:inset 1px 1px 0 #fdfbff28,inset -1px -1px 0 #12112766,0 18px 32px -22px #020414da,0 2px 4px #02041833;
+ --fv-spectrum:linear-gradient(104deg,#7760b7,#cfb3ff 23%,#fff3c9 48%,#f4aecc 72%,#88bcff);
+ --fv-edge:linear-gradient(92deg,var(--fv-deep) 0%,var(--fv-stone) 42%,var(--fv-bright) 53%,var(--fv-stone) 61%,var(--fv-deep));
+ --fv-metal:linear-gradient(159deg,#fff9f0 5%,#cdd4f3 45%,#b4b9d9 73%,#d9d6ef);
+ --fv-angle:9px;--fv-cut:polygon(var(--fv-angle) 0,100% 0,100% calc(100% - var(--fv-angle)),calc(100% - var(--fv-angle)) 100%,0 100%,0 var(--fv-angle));
+ --fv-ease:cubic-bezier(.2,.78,.22,1);--fv-speed:220ms;
+}
+[data-look="vesper"] [data-stone=blue],[data-look="vesper"][data-stone=blue]{--fv-stone:var(--fv-blue);--fv-bright:#ecfdff;--fv-deep:#326ad1}
+[data-look="vesper"] [data-stone=gold],[data-look="vesper"][data-stone=gold]{--fv-stone:var(--fv-gold);--fv-bright:#fff4d8;--fv-deep:#a86438}
+[data-look="vesper"] [data-stone=rose],[data-look="vesper"][data-stone=rose]{--fv-stone:var(--fv-rose);--fv-bright:#ffe4f4;--fv-deep:#ac3568}
+[data-look="vesper"] [data-stone=ice],[data-look="vesper"][data-stone=ice]{--fv-stone:var(--fv-ice);--fv-bright:#fff;--fv-deep:#707abe}
+[data-look="vesper"] [data-stone=violet],[data-look="vesper"][data-stone=violet]{--fv-stone:var(--fv-violet);--fv-bright:#e4ceff;--fv-deep:#6746c6}
+[data-look="vesper"] .fv-canvas,[data-look="vesper"].fv-canvas{background:var(--fv-field) fixed;color:var(--fv-ink);font:400 16px/1.55 var(--fv-body)}
+[data-look="vesper"] .fv-eyebrow{font:500 11px/1.4 var(--fv-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--fv-stone)}
+[data-look="vesper"] .fv-panel{
+ position:relative;isolation:isolate;box-sizing:border-box;
+ background:var(--fv-light),var(--fv-glass);border:1px solid var(--fv-rail);border-radius:13px 3px;
+ box-shadow:var(--fv-shadow);color:var(--fv-ink);transition:transform var(--fv-speed) var(--fv-ease),box-shadow var(--fv-speed),border-color var(--fv-speed)
+}
+[data-look="vesper"] .fv-panel:is([open],[aria-pressed=true],:focus-within){border-color:color-mix(in srgb,var(--fv-stone) 76%,var(--fv-rail));box-shadow:var(--fv-shadow),inset 0 2px 0 var(--fv-stone)}
+[data-look="vesper"] .fv-button{
+ position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.7em;
+ font:600 14px/1.4 var(--fv-body);min-height:44px;padding:10px 18px;border:0;color:#15162b;
+ background:var(--fv-metal);clip-path:var(--fv-cut);box-shadow:inset 0 1px 0 #fff;
+ transition:transform var(--fv-speed) var(--fv-ease),filter var(--fv-speed);cursor:pointer
+}
+[data-look="vesper"] .fv-button[aria-pressed=true]{background:var(--fv-edge)}
+[data-look="vesper"] .fv-button:focus-visible{outline:3px solid #1e154f;outline-offset:-6px}
+[data-look="vesper"] .fv-glyph{display:inline-block;width:11px;height:11px;flex:none;transform:rotate(45deg);background:conic-gradient(from 45deg,var(--fv-bright) 25%,var(--fv-deep) 0 50%,#342444 0 75%,var(--fv-stone) 0)}
+/* The highlight is on a separate plane. It cannot intercept a click. */
+[data-look="vesper"] [data-refract]{isolation:isolate;position:relative}
+[data-look="vesper"] [data-refract]::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;z-index:-1;
+ background:radial-gradient(ellipse 235px 135px at var(--fv-x,50%) var(--fv-y,0%),color-mix(in srgb,var(--fv-stone) 22%,transparent),transparent);
+ opacity:0;transition:opacity var(--fv-speed)}
+[data-look="vesper"] [data-refract]:focus-within::after{opacity:.75}
+@media(hover:hover) and (pointer:fine){
+ [data-look="vesper"] [data-refract]:hover::after{opacity:1}
+ [data-look="vesper"] .fv-panel[data-refract]:hover{transform:translateY(-3px);border-color:var(--fv-stone);box-shadow:var(--fv-shadow),0 14px 30px -26px var(--fv-stone)}
+ [data-look="vesper"] .fv-button:hover{filter:brightness(1.09);transform:translateY(-2px)}
+}
+[data-look="vesper"] :is(.fv-button,.fv-panel[data-refract]):active{transform:translateY(1px) scale(.994);transition-duration:85ms}
+[data-look="vesper"] [data-refract][data-flash]::after{animation:fv-flash 460ms var(--fv-ease)}
+@keyframes fv-flash{0%{opacity:.25;box-shadow:inset 0 0 0 1px var(--fv-bright)}38%{opacity:1;box-shadow:inset 0 0 28px -10px var(--fv-stone)}100%{opacity:.25;box-shadow:inset 0 0 0 1px transparent}}
+[data-look="vesper"] dialog.fv-panel{position:fixed;inset:0;transform-origin:0 0;max-height:88dvh;overflow:auto;margin:auto}
+[data-look="vesper"] dialog.fv-panel::backdrop{background:#080818a1;backdrop-filter:blur(6px)}
+[data-look="vesper"][data-motion="off"] :is(.fv-panel,.fv-button,[data-refract]),[data-look="vesper"][data-motion="off"] [data-refract]::after{animation:none!important;transition:none!important;transform:none!important}
+@media(prefers-reduced-motion:reduce){
+ [data-look="vesper"] :is(.fv-panel,.fv-button,[data-refract]),[data-look="vesper"] [data-refract]::after{transition:none!important;animation:none!important;transform:none!important}
+}
+@media(forced-colors:active){[data-look="vesper"] :is(.fv-button,.fv-panel){outline:1px solid ButtonText;clip-path:none}[data-look="vesper"] [aria-pressed=true]{outline:3px solid Highlight}}
