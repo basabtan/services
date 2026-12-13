@@ -17,10 +17,11 @@ Download the [repository ZIP](https://github.com/basabtan/services/archive/refs/
 | Gold / glass button collection | [Interactive playground](gold-button-showcase.html) | CSS and drag interactions embedded in the preview |
 | Facet: Ivory + Graphite + Ruby | [Style tile](facet-style-tile.html) (Ivory and Graphite modes) | [Facet tokens CSS](facet-tokens.css) |
 | Facet Studio: crystal, gunmetal, ruby (photorealistic) | [Style tile](facet-studio-style-tile.html) | [Material recipes CSS](facet-studio-materials.css) |
+| **Facet Vesper** · smoked crystal, platinum and five stones | [Interactive preview](vesper/Vesper.html) | [Guide](vesper/README.md) · [CSS](vesper/vesper.css) · [Motion](vesper/vesper.js) · [Tokens](vesper/vesper.tokens.json) |
 | **AURUM** · **Half-baked** | [Sentinel report preview](aurum/AURUM_Theme.html), [visual reference](aurum/AURUM_Material_Plate.png) | [CSS](aurum/aurum.css), [JSON tokens](aurum/aurum.tokens.json), [usage guide](aurum/README.md) |
 | **Concord** (alias **og**) — paper, graphite, sapphire | [Style tile](concord-style-tile.html) | [Portable CSS](concord-theme.css), [JSON](concord-tokens.json), complete app skin in [concord/](concord/) |
 
-There are four reusable palette families plus the standalone references listed above. The Concord theme is another separate family, described in **Concord** below. The two Facet tiles are a separate family built from the Facet logo; they use their own variables (`--bg`, `--accent`, `--ruby` and so on, toggled by `data-theme="dark"`) and are not part of the `--zs-*` palette layer or `themes.json`. The original reskins and button collection are retained as separate references. They are not silently substituted for the later approved style tiles. Ask AI examples are visual demos, not live AI services. Some style tiles load optional Google Fonts; system fonts are available as fallbacks.
+There are four reusable palette families plus the standalone references listed above. The Concord theme is another separate family, described in **Concord** below. The original two Facet tiles are a separate family built from the Facet logo; they use their own variables (`--bg`, `--accent`, `--ruby` and so on, toggled by `data-theme="dark"`) and are not part of the `--zs-*` palette layer or `themes.json`. The original reskins and button collection are retained as separate references. They are not silently substituted for the later approved style tiles. Ask AI examples are visual demos, not live AI services. Some style tiles load optional Google Fonts; system fonts are available as fallbacks.
 
 The approved main file is an exact copy of Bader's supplied `zeal-ivory-style-tile (1).html`. Its built-in **Ink blue** switch is that attachment's legacy dark companion; it is separate from the newer **Ink Blue + Platinum** design linked above. `index.html` uses the approved file with collection navigation added near the footer. The standalone Ivory CSS/JSON match the attachment's own downloads; the newer Ink Blue reference and its exports are retained under separate filenames.
 
@@ -69,6 +70,10 @@ The palette selectors target `:root[data-zeal-theme]`. Set the attribute on `<ht
 [approved-palettes.css](approved-palettes.css) imports the shared tokens and adds ZEAL-specific component adapters and compatibility aliases. It overrides generic root variables including `--bg`, `--text`, and `--accent` (some with `!important`) and maps `--zt-*` variables. Use it only when you want that integration and your markup matches its selectors. The standalone Ivory CSS is a broader specimen stylesheet with global selectors and a separate `data-theme` convention; review or scope it before importing it into another app. Do not load all stylesheets indiscriminately.
 
 The existing Repair Report and Change Requests panels still use their own styles and variables. These new theme resources are opt-in. Religion/provenance gradient values from the approved source are retained unchanged.
+
+## Facet Vesper
+
+[Facet Vesper](vesper/README.md) extends Facet Jewel with a low-light, five-stone palette, pointer reflections and an accessible expanding detail card. Its standalone preview includes motion controls and downloadable source files. It uses scoped `--fv-*` variables and keeps the existing palette switcher independent.
 
 ## Concord (alias "og")
 

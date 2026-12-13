@@ -1,0 +1,73 @@
+{
+  "name": "Facet Vesper",
+  "version": "1.0",
+  "scope": "[data-look=\"vesper\"]",
+  "colors": {
+    "sky": "#101324",
+    "base": "#181D32",
+    "ink": "#FCF6EF",
+    "muted": "#C2C5DD",
+    "silver": "#E7E8FA"
+  },
+  "stones": [
+    {
+      "id": "violet",
+      "name": "Amethyst",
+      "role": "Selection",
+      "color": "#C2A3FF",
+      "image": "vesper",
+      "note": "Marks the current choice. Pair the violet edge with a visible check, label or pressed state."
+    },
+    {
+      "id": "blue",
+      "name": "Sapphire",
+      "role": "Navigation",
+      "color": "#82C5FF",
+      "image": "sapphire",
+      "note": "Guides movement between views. A blue edge follows the active destination and leaves the text legible."
+    },
+    {
+      "id": "gold",
+      "name": "Citrine",
+      "role": "Attention",
+      "color": "#FFC682",
+      "image": "amber",
+      "note": "Draws the eye to an item that needs a decision. A little warmth is enough against the blue glass."
+    },
+    {
+      "id": "rose",
+      "name": "Ruby",
+      "role": "Exception",
+      "color": "#FF92AF",
+      "image": "ruby",
+      "note": "Highlights an exception or a choice with lasting effects. Describe the consequence beside the color."
+    },
+    {
+      "id": "ice",
+      "name": "Diamond",
+      "role": "Reference",
+      "color": "#DADFFC",
+      "image": "ice",
+      "note": "Keeps supporting material quiet. Use the silver edge for labels, reference values and secondary controls."
+    }
+  ],
+  "typography": {
+    "display": "Josefin Sans",
+    "body": "IBM Plex Sans",
+    "mono": "IBM Plex Mono"
+  },
+  "motion": {
+    "liftPx": 3,
+    "hoverMs": 220,
+    "pressMs": 85,
+    "flashMs": 460,
+    "cardOpenMs": 360,
+    "cardCloseMs": 270,
+    "easing": "cubic-bezier(.2,.78,.22,1)",
+    "reducedMotion": "static"
+  },
+  "geometry": {
+    "cutPx": 9,
+    "panelRadius": "13px 3px"
+  }
+}
